@@ -1,8 +1,7 @@
 /* PDX GUIDE: caché para que funcione sin cobertura.
    IMPORTANTE: sube el número de VERSION cada vez que publiques cambios. */
 const VERSION = "pdx-guia-v21";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./img/icon-192.png",
-  "./img/xmas/x01.webp", "./img/xmas/x02.webp", "./img/xmas/x03.webp", "./img/xmas/x04.webp", "./img/xmas/x05.webp", "./img/xmas/x06.webp"];
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./img/icon-192.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()).catch(() => self.skipWaiting()));
 });
